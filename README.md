@@ -1,50 +1,41 @@
-# Welcome to your Expo app 👋
+# 📱 Project Name (e.g., Node.js Authentication)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+[![YouTube](https://www.youtube.com/playlist?list=PLKxJT9WD-rAGiQcjUdCIaLb4XfJgQCwlQ)](Fullstack Authentication: Node.js, React Native & OAuth Series)
 
-## Get started
+This repository contains the source code for the **[Fullstack Authentication: Node.js, React Native & OAuth Series]** tutorial series on YouTube. In this course, we build a full-stack authentication system using **React Native, Node.js, and MySQL**.
 
-1. Install dependencies
+## 📺 Watch the Tutorial
+Click the image below to watch the full playlist:
 
-   ```bash
-   npm install
-   ```
+[![Watch the Video](https://www.youtube.com/playlist?list=PLKxJT9WD-rAGiQcjUdCIaLb4XfJgQCwlQ)](Fullstack Authentication: Node.js, React Native & OAuth Series)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Tech Stack
+* **Frontend:** React Native (Expo)
+* **State Management:** Zustand
+* **Backend:** Node.js
+* **Database:** MySQL
 
-In the output, you'll find options to open the app in a
+## 🛠️ Installation & Setup
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  **Clone the repository**
+    ```bash
+    git clone [https://github.com/alaagamal1/reactnative_authentication.git](https://github.com/alaagamal1/reactnative_authentication.git)
+    cd REPO_NAME
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2.  **Install dependencies**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
 
-## Get a fresh project
+3.  **Run the App**
+    ```bash
+    npx expo start
+    ```
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🤝 Support
+If you found this code helpful, please give this repo a ⭐ star and [subscribe to the channel](https://www.youtube.com/@cotupia)!
