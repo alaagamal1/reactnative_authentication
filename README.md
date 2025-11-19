@@ -32,7 +32,7 @@ In this course, we build a robust authentication system for a mobile application
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/alaagamal1/reactnative_authentication.git](https://github.com/alaagamal1/reactnative_authentication.git)
+    git clone https://github.com/alaagamal1/reactnative_authentication.git
     ```
 
 2.  **Install Dependencies**
